@@ -92,6 +92,8 @@
 
 .PARAMETER MinUBR
     Lowest update build revision (the number after 17763.) allowed before rearming.
+    The default 9625 is for Windows Server 2019. For Server 2022 or 2025 the numbers are
+    different: set it to the UBR of the CU you patched to.
 
 .PARAMETER RebootTimeoutSeconds
     How long to wait for each server to come back after its reboot.
@@ -169,7 +171,8 @@ if (@($builds).Count -gt 1) {
 
 # The machine running the script goes last
 $local = $ComputerName | Where-Object { $_ -eq $env:COMPUTERNAME -or $_ -in 'localhost', '.' }
-$order = @($ComputerName | Where-Object { $_ -notin $local }) + @($local)
+$order = @($ComputerName | Where-Object { $_ -notin $local })
+if ($local) { $order += @($local) }
 
 foreach ($server in $order) {
     Write-Host "`n--- $server ---" -ForegroundColor Cyan

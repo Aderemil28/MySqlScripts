@@ -202,6 +202,7 @@ the nodes. Walkthrough: [Patch an AG or distributed AG in rolling order](https:/
 | [tsql-quick-reference.md](cheatsheets/tsql-quick-reference.md) | Everyday T-SQL and admin commands, and a few common misconceptions |
 | [sp_whoisactive-usage.md](cheatsheets/sp_whoisactive-usage.md) | The sp_WhoIsActive parameter combinations I use most |
 | [third-party-tools.md](cheatsheets/third-party-tools.md) | Community tools I rely on and where to get them |
+| [home-lab-eval-rearm.md](cheatsheets/home-lab-eval-rearm.md) | My home lab's Windows Server eval rearm runbook: the exact commands for the next rearm in June 2027 |
 
 ## Running PowerShell scripts
 
