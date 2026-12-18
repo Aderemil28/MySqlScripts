@@ -165,6 +165,7 @@ cheatsheets/        quick references (T-SQL, sp_WhoIsActive, third-party tools)
 | [Find-SSMSLeftoverFiles.ps1](powershell/Find-SSMSLeftoverFiles.ps1) | Scans for binaries left over from an old SSMS version after an upgrade |
 | [Get-SqlServerEdition.ps1](powershell/Get-SqlServerEdition.ps1) | Edition, version and patch level of every instance from the registry, local or remote |
 | [Get-InstalledSoftware.ps1](powershell/Get-InstalledSoftware.ps1) | Installed software from the registry on one or many servers, with optional CSV per server |
+| [Invoke-EvalRearm.ps1](powershell/Invoke-EvalRearm.ps1) | Lab use: reports Windows Server evaluation license status and rearms and reboots servers one at a time with `-Execute`; step by step in `Get-Help` |
 
 ### PowerShell: AG-aware patching and SSMS updates
 
